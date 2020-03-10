@@ -64,9 +64,7 @@ ROBOTSTXT_OBEY = False
 
 # Configure item pipelines
 # See https://docs.scrapy.org/en/latest/topics/item-pipeline.html
-# ITEM_PIPELINES = {
-#    'Scraper_Project_ML.pipelines.ScraperProjectMlPipeline': 300,
-# }
+ITEM_PIPELINES = {"Scraper_Project_ML.pipelines.ScraperProjectMlPipeline": 300}
 
 # Enable and configure the AutoThrottle extension (disabled by default)
 # See https://docs.scrapy.org/en/latest/topics/autothrottle.html
@@ -88,3 +86,11 @@ ROBOTSTXT_OBEY = False
 # HTTPCACHE_DIR = 'httpcache'
 # HTTPCACHE_IGNORE_HTTP_CODES = []
 # HTTPCACHE_STORAGE = 'scrapy.extensions.httpcache.FilesystemCacheStorage'
+
+# Settings for DB
+DATABASE_IP_LEAGUE, DATABASE_PORT_LEAGUE = "127.0.0.1", 27017
+DATABASE_NAME_LEAGUE, DATABASE_COLLECTION_LEAGUE, DATABASE_COMPETITION_LEAGUE = (
+    "LeagueData",
+    "LeagueTable",
+    "Competition_Table",
+)
