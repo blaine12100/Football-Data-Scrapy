@@ -1,7 +1,5 @@
 import scrapy
 import datefinder, sys
-
-# from ..pipelines import ScraperProjectMlPipeline
 from Scraper_Project_ML.items import LeagueTable, CompetitionRecord
 
 

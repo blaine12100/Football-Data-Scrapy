@@ -47,3 +47,22 @@ class CompetitionRecord(Item):
     club_name = Field()
     competition_name = Field()
     collection_name = Field()
+
+
+class Manager_Stats(Item):
+    # Model for Manager Stats Per Season Per Team
+    matches_played = Field()
+    manager_name = Field()
+    club_name = Field()
+    matches_won = Field()
+    matches_draw = Field()
+    matches_lost = Field()
+    goals_for = Field()
+    goals_against = Field()
+    goal_difference = Field()
+    win_percentage = Field()
+    total_points = Field()
+    points_match = Field()
+    collection_name = Field()
+    season = Field()
+
