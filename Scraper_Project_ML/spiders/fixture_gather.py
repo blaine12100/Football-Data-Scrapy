@@ -7,7 +7,7 @@ class Fixture_Schedule(scrapy.Spider):
 
     name = "Fixture_Schedule"
 
-    years_list = [str(item) for item in range(2014, 2020)]
+    years_list = [str(item) for item in range(2013, 2020)]
 
     urls = "https://www.transfermarkt.com/premier-league/jahrestabelle/wettbewerb/GB1/saison_id/"
 
@@ -17,7 +17,7 @@ class Fixture_Schedule(scrapy.Spider):
 
         # print(self.urls + self.years_list[0])
 
-        # Get Data for Past 5 Years
+        # Get Data for Past 6 Years
         for item in self.years_list:
             # print(item)
             yield scrapy.Request(
